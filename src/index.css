@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F8F5EF;
+    color: #242321;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid #B49762;
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .hairline {
+    border-color: rgba(216, 199, 172, 0.55);
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center bg-charcoal text-ivory px-7 py-3.5 text-xs uppercase tracking-editorial font-medium transition-colors duration-300 hover:bg-[#3A3733] disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center border border-charcoal text-charcoal bg-transparent px-7 py-3.5 text-xs uppercase tracking-editorial font-medium transition-colors duration-300 hover:bg-charcoal hover:text-ivory disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center bg-gold text-white px-7 py-3.5 text-xs uppercase tracking-editorial font-medium transition-colors duration-300 hover:bg-[#9D814F] disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .input-luxury {
+    @apply w-full bg-white border border-champagne/80 px-4 py-3 text-sm text-charcoal placeholder:text-stone/60 focus:border-charcoal focus:outline-none transition-colors;
+  }
+  .label-luxury {
+    @apply block text-[11px] uppercase tracking-editorial text-stone mb-2 font-medium;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
