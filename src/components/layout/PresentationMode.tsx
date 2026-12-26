@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Sparkles, X, RotateCcw, Shield, ArrowRight } from 'lucide-react';
+import { X, RotateCcw, Shield, ArrowRight } from 'lucide-react';
 import { useStore } from '../../stores/useStore';
 
 export const PresentationMode: React.FC = () => {
